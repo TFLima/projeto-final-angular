@@ -178,7 +178,7 @@ biblioteca-digital/
 **Erros comuns:** porta 3000 ocupada (use `--port 3001` e ajuste a URL depois); `db.json` com vírgula sobrando (JSON inválido).
 
 - [x] 3.1 json-server 0.17.4 instalado
-- [ ] 3.2 `db.json` criado com dados iniciais
+- [x] 3.2 `db.json` criado com dados iniciais
 - [x] 3.3 Script `npm run api` funcionando
 - [x] 3.4 Endpoints testados no navegador ou cliente HTTP
 - [x] 3.5 Decisão sobre ids iniciais registrada na seção 12
@@ -228,13 +228,13 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 **Perguntas para fixação:** qual a diferença entre `declarations` e `exports`? Por que o `Observable` só faz a requisição depois do `subscribe`?
 
-- [ ] 4.1 SharedModule criado
-- [ ] 4.2 Interface `Livro` criada
-- [ ] 4.3 `provideHttpClient()` configurado no AppModule
-- [ ] 4.4 `LivroService` com os 5 métodos CRUD
+- [x] 4.1 SharedModule criado
+- [x] 4.2 Interface `Livro` criada
+- [x] 4.3 `provideHttpClient()` configurado no AppModule
+- [x] 4.4 `LivroService` com os 5 métodos CRUD
 - [ ] 4.5 NavbarComponent com links `routerLink` e `routerLinkActive`
-- [ ] 4.6 Navbar exportada e exibida no AppComponent
-- [ ] 4.7 Teste de `listar()` no console OK
+- [x] 4.6 Navbar exportada e exibida no AppComponent
+- [x] 4.7 Teste de `listar()` no console OK
 - [ ] 4.8 (Recomendado) componente reutilizável extra (erro de campo / alerta)
 
 ---
@@ -419,7 +419,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapas 1 e 2 concluídas. Etapa 3 quase concluída: falta corrigir o `db.json` (3.2: campo `genero` e dados do PDF). Depois, Etapa 4 (SharedModule).
+**Estado atual:** Etapas 1, 2 e 3 concluídas. Etapa 4: falta trocar `routerLink="#"` por `routerLink="/"` na marca da navbar (4.5) e decidir sobre o componente extra (4.8). Depois, Etapa 5 (Home e rotas).
 
 **Decisões tomadas:**
 - Ids iniciais: mantidos como "1" e "2", iguais aos do PDF, mas em texto (com aspas). Novos livros recebem UUID, então `id` será tipado como `string` (tarefa 4.2).
@@ -433,7 +433,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 |---|---|---|
 | 2026-12-25 | Guia criado | Nenhuma etapa iniciada |
 | 2026-12-27 | Etapa 1 | Node 22.24.0, npm 10.9.9 e Angular CLI 18.2.21 instalados. Execução de scripts liberada no PowerShell (`RemoteSigned`, usuário atual) |
-| 2026-12-28 | Etapas 2 e 3 | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
+| 2026-12-28 | Etapas 2, 3 e 4 (parcial) | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
 
 ---
 
