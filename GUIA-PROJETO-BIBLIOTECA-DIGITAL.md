@@ -148,7 +148,7 @@ biblioteca-digital/
 - [x] 2.1 Projeto criado com `--no-standalone --routing`
 - [x] 2.2 `ng serve` funcionando
 - [x] 2.3 Bootstrap instalado e configurado (CSS + JS)
-- [ ] 2.4 Template inicial limpo
+- [x] 2.4 Template inicial limpo
 - [x] 2.5 Repositório git iniciado (opcional)
 
 ---
@@ -179,8 +179,8 @@ biblioteca-digital/
 
 - [x] 3.1 json-server 0.17.4 instalado
 - [ ] 3.2 `db.json` criado com dados iniciais
-- [ ] 3.3 Script `npm run api` funcionando
-- [ ] 3.4 Endpoints testados no navegador ou cliente HTTP
+- [x] 3.3 Script `npm run api` funcionando
+- [x] 3.4 Endpoints testados no navegador ou cliente HTTP
 - [x] 3.5 Decisão sobre ids iniciais registrada na seção 12
 
 ---
@@ -419,10 +419,10 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapa 1 concluída. Etapa 2 quase concluída: falta remover o botão de teste do `app.component.html` (2.4). Depois, Etapa 3 (JSON Server).
+**Estado atual:** Etapas 1 e 2 concluídas. Etapa 3 quase concluída: falta corrigir o `db.json` (3.2: campo `genero` e dados do PDF). Depois, Etapa 4 (SharedModule).
 
 **Decisões tomadas:**
-- Ids iniciais: mantidos como números (1 e 2), iguais aos do PDF. Novos livros recebem UUID, então `id` será tipado como `string | number` (tarefa 4.2).
+- Ids iniciais: mantidos como "1" e "2", iguais aos do PDF, mas em texto (com aspas). Novos livros recebem UUID, então `id` será tipado como `string` (tarefa 4.2).
 - (ex.: componente reutilizável extra escolhido)
 
 **Pasta do projeto:** `~/Documentos/projetos/projeto-final-angular/biblioteca-digital` (Linux; antes em `C:\curso-angular\biblioteca-digital`, no Windows)
@@ -433,7 +433,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 |---|---|---|
 | 2026-12-25 | Guia criado | Nenhuma etapa iniciada |
 | 2026-12-27 | Etapa 1 | Node 22.24.0, npm 10.9.9 e Angular CLI 18.2.21 instalados. Execução de scripts liberada no PowerShell (`RemoteSigned`, usuário atual) |
-| 2026-12-28 | Etapa 2 | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
+| 2026-12-28 | Etapas 2 e 3 | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
 
 ---
 
