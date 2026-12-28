@@ -177,11 +177,11 @@ biblioteca-digital/
 
 **Erros comuns:** porta 3000 ocupada (use `--port 3001` e ajuste a URL depois); `db.json` com vírgula sobrando (JSON inválido).
 
-- [ ] 3.1 json-server 0.17.4 instalado
+- [x] 3.1 json-server 0.17.4 instalado
 - [ ] 3.2 `db.json` criado com dados iniciais
 - [ ] 3.3 Script `npm run api` funcionando
 - [ ] 3.4 Endpoints testados no navegador ou cliente HTTP
-- [ ] 3.5 Decisão sobre ids iniciais registrada na seção 12
+- [x] 3.5 Decisão sobre ids iniciais registrada na seção 12
 
 ---
 
@@ -422,7 +422,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 **Estado atual:** Etapa 1 concluída. Etapa 2 quase concluída: falta remover o botão de teste do `app.component.html` (2.4). Depois, Etapa 3 (JSON Server).
 
 **Decisões tomadas:**
-- (ex.: ids iniciais convertidos para UUID? sim/não)
+- Ids iniciais: mantidos como números (1 e 2), iguais aos do PDF. Novos livros recebem UUID, então `id` será tipado como `string | number` (tarefa 4.2).
 - (ex.: componente reutilizável extra escolhido)
 
 **Pasta do projeto:** `~/Documentos/projetos/projeto-final-angular/biblioteca-digital` (Linux; antes em `C:\curso-angular\biblioteca-digital`, no Windows)
