@@ -147,9 +147,9 @@ biblioteca-digital/
 
 - [x] 2.1 Projeto criado com `--no-standalone --routing`
 - [x] 2.2 `ng serve` funcionando
-- [ ] 2.3 Bootstrap instalado e configurado (CSS + JS)
+- [x] 2.3 Bootstrap instalado e configurado (CSS + JS)
 - [ ] 2.4 Template inicial limpo
-- [ ] 2.5 Repositório git iniciado (opcional)
+- [x] 2.5 Repositório git iniciado (opcional)
 
 ---
 
@@ -419,13 +419,13 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapa 1 concluída. Etapa 2 em andamento: próxima tarefa é a 2.3 (Bootstrap).
+**Estado atual:** Etapa 1 concluída. Etapa 2 quase concluída: falta remover o botão de teste do `app.component.html` (2.4). Depois, Etapa 3 (JSON Server).
 
 **Decisões tomadas:**
 - (ex.: ids iniciais convertidos para UUID? sim/não)
 - (ex.: componente reutilizável extra escolhido)
 
-**Pasta do projeto:** `C:\curso-angular\biblioteca-digital`
+**Pasta do projeto:** `~/Documentos/projetos/projeto-final-angular/biblioteca-digital` (Linux; antes em `C:\curso-angular\biblioteca-digital`, no Windows)
 
 **Histórico de sessões:**
 
@@ -433,6 +433,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 |---|---|---|
 | 2026-12-25 | Guia criado | Nenhuma etapa iniciada |
 | 2026-12-27 | Etapa 1 | Node 22.24.0, npm 10.9.9 e Angular CLI 18.2.21 instalados. Execução de scripts liberada no PowerShell (`RemoteSigned`, usuário atual) |
+| 2026-12-28 | Etapa 2 | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
 
 ---
 
