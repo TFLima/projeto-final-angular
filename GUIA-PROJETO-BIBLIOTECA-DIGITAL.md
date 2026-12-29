@@ -332,9 +332,9 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 **Pergunta para fixação:** por que validar no frontend não dispensa validação no backend em um sistema real?
 
-- [ ] 7.1 ReactiveFormsModule importado no LivrosModule
-- [ ] 7.2 LivroFormComponent criado e roteado em `/livros/novo`
-- [ ] 7.3 FormGroup com required em todos os campos e min(1901) no ano
+- [x] 7.1 ReactiveFormsModule importado no LivrosModule
+- [x] 7.2 LivroFormComponent criado e roteado em `/livros/novo`
+- [x] 7.3 FormGroup com required em todos os campos e min(1901) no ano
 - [ ] 7.4 Mensagens de validação com estilo Bootstrap
 - [ ] 7.5 Cadastro salvando com UUID e redirecionando
 - [ ] 7.6 Botão Cancelar
@@ -419,7 +419,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapas 1, 2, 3, 5 e 6 concluídas. Etapa 4 concluída, exceto o componente extra (4.8), adiado para a Etapa 7. Próxima: Etapa 7 (formulário de cadastro), a partir da 7.1.
+**Estado atual:** Etapas 1, 2, 3, 5 e 6 concluídas. Etapa 4 concluída, exceto o componente extra (4.8), adiado para a Etapa 7. Etapa 7 em andamento: formulário abre em `/livros/novo` com as regras definidas (7.1 a 7.3). Salvar e cancelar estão no código e revisados, mas falta o aluno confirmar o teste no navegador (7.5 e 7.6): UUID e `ano` numérico no `db.json`, e Cancelar voltando sem salvar. Próximo: mensagens de validação e estilo Bootstrap (7.4) e, depois, extrair o componente de erro de campo para o SharedModule (4.8).
 
 **Decisões tomadas:**
 - Ids iniciais: mantidos como "1" e "2", iguais aos do PDF, mas em texto (com aspas). Novos livros recebem UUID, então `id` será tipado como `string` (tarefa 4.2).
@@ -434,7 +434,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 | 2026-12-25 | Guia criado | Nenhuma etapa iniciada |
 | 2026-12-27 | Etapa 1 | Node 22.24.0, npm 10.9.9 e Angular CLI 18.2.21 instalados. Execução de scripts liberada no PowerShell (`RemoteSigned`, usuário atual) |
 | 2026-12-28 | Etapas 2, 3 e 4 (parcial) | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
-| 2026-12-29 | Etapas 4 (4.5), 5 e 6 | Home, LivrosModule com lazy loading, rota coringa, listagem, exclusão e erros da API testados no navegador. Os links Editar e Novo livro voltam para a Home até as rotas das Etapas 7 e 8 existirem. Projeto de volta ao Windows, em `Documents\cursos\projeto-final-angular`. `.node-version` fixa o Node 22 (fnm); conferir `node -v` ao abrir o terminal |
+| 2026-12-29 | Etapas 4 (4.5), 5, 6 e 7 (parcial) | Home, LivrosModule com lazy loading, rota coringa, listagem, exclusão e erros da API testados no navegador. O link Editar volta para a Home até a rota da Etapa 8 existir. Se uma mudança não aparecer no navegador e o código compilar, reiniciar o `npm start`. Projeto de volta ao Windows, em `Documents\cursos\projeto-final-angular`. `.node-version` fixa o Node 22 (fnm); conferir `node -v` ao abrir o terminal |
 
 ---
 

@@ -1,0 +1,28 @@
+@if(erroSalvar) {
+<div class="alert alert-danger" role="alert">{{ erroSalvar }}</div>
+}
+
+<form [formGroup]="form" (ngSubmit)="salvarLivro()">
+    <div>
+        <label for="titulo">Título</label>
+        <input id="titulo" type="text" name="titulo" formControlName="titulo" />
+    </div>
+
+    <div>
+        <label for="autor">Autor</label>
+        <input id="autor" type="text" name="autor" formControlName="autor" />
+    </div>
+
+    <div>
+        <label for="genero">Gênero</label>
+        <input id="genero" type="text" name="genero" formControlName="genero" />
+    </div>
+
+    <div>
+        <label for="ano">Ano de publicação</label>
+        <input id="ano" type="number" name="ano" formControlName="ano" />
+    </div>
+
+    <button type="submit">Salvar</button>
+    <button type="button" (click)="cancelar()">Cancelar</button>
+</form>
