@@ -1,0 +1,42 @@
+<div class="d-flex align-items-center justify-content-between mb-3">
+    <h1 class="mb-0">Lista de Livros</h1>
+    <a class="btn btn-primary" routerLink="/livros/novo">Novo livro</a>
+</div>
+
+@if(erroCarregar) {
+<div class="alert alert-danger" role="alert">{{ erroCarregar }}</div>
+}@else {
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th>Ações</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Ano</th>
+            <th>Gênero</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (livro of livros; track livro.id) {
+        <tr>
+            <td>
+                <a class="btn btn-sm btn-outline-primary me-2" [routerLink]="['/livros/editar', livro.id]">Editar</a>
+                <button type="button" class="btn btn-sm btn-danger" (click)="excluirLivro(livro)">Excluir</button>
+            </td>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.ano }}</td>
+            <td>{{ livro.genero }}</td>
+        </tr>
+        } @empty {
+        <tr>
+            <td colspan="5">Nenhum livro cadastrado</td>
+        </tr>
+        }
+    </tbody>
+</table>
+}
+
+@if (erroRemover) {
+<div class="alert alert-danger" role="alert">{{ erroRemover }}</div>
+}

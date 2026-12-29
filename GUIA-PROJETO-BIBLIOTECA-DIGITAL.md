@@ -232,7 +232,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 - [x] 4.2 Interface `Livro` criada
 - [x] 4.3 `provideHttpClient()` configurado no AppModule
 - [x] 4.4 `LivroService` com os 5 métodos CRUD
-- [ ] 4.5 NavbarComponent com links `routerLink` e `routerLinkActive`
+- [x] 4.5 NavbarComponent com links `routerLink` e `routerLinkActive`
 - [x] 4.6 Navbar exportada e exibida no AppComponent
 - [x] 4.7 Teste de `listar()` no console OK
 - [ ] 4.8 (Recomendado) componente reutilizável extra (erro de campo / alerta)
@@ -257,10 +257,10 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 **Ponto de verificação:** `/` mostra a Home; o link "Início" da navbar leva até ela; uma URL inexistente (`/xyz`) volta para a Home. Na aba *Network* do DevTools, o chunk do módulo de livros só carrega ao acessar `/livros` (depois da etapa 6).
 
-- [ ] 5.1 HomeComponent criado e estilizado
-- [ ] 5.2 LivrosModule criado com `--routing`
-- [ ] 5.3 Rotas raiz com lazy loading e rota coringa
-- [ ] 5.4 Navegação Home funcionando
+- [x] 5.1 HomeComponent criado e estilizado
+- [x] 5.2 LivrosModule criado com `--routing`
+- [x] 5.3 Rotas raiz com lazy loading e rota coringa
+- [x] 5.4 Navegação Home funcionando
 
 ---
 
@@ -291,12 +291,12 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 **Erros comuns:** `NullInjectorError: HttpClient` (faltou `provideHttpClient()`); `routerLink` não funciona (o `LivrosModule` precisa importar `RouterModule`, que já vem pelo `LivrosRoutingModule`).
 
-- [ ] 6.1 LivroListaComponent criado e roteado em `/livros`
-- [ ] 6.2 Tabela Bootstrap exibindo os livros
-- [ ] 6.3 Mensagem para lista vazia
-- [ ] 6.4 Botão Editar levando à rota de edição
-- [ ] 6.5 Exclusão com confirmação, atualizando a lista
-- [ ] 6.6 Tratamento de erro da API
+- [x] 6.1 LivroListaComponent criado e roteado em `/livros`
+- [x] 6.2 Tabela Bootstrap exibindo os livros
+- [x] 6.3 Mensagem para lista vazia
+- [x] 6.4 Botão Editar levando à rota de edição
+- [x] 6.5 Exclusão com confirmação, atualizando a lista
+- [x] 6.6 Tratamento de erro da API
 
 ---
 
@@ -419,11 +419,11 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapas 1, 2 e 3 concluídas. Etapa 4: falta trocar `routerLink="#"` por `routerLink="/"` na marca da navbar (4.5) e decidir sobre o componente extra (4.8). Depois, Etapa 5 (Home e rotas).
+**Estado atual:** Etapas 1, 2, 3, 5 e 6 concluídas. Etapa 4 concluída, exceto o componente extra (4.8), adiado para a Etapa 7. Próxima: Etapa 7 (formulário de cadastro), a partir da 7.1.
 
 **Decisões tomadas:**
 - Ids iniciais: mantidos como "1" e "2", iguais aos do PDF, mas em texto (com aspas). Novos livros recebem UUID, então `id` será tipado como `string` (tarefa 4.2).
-- (ex.: componente reutilizável extra escolhido)
+- Componente reutilizável extra (4.8): mensagem de erro de campo, a ser criado na Etapa 7, junto com o formulário.
 
 **Pasta do projeto:** `~/Documentos/projetos/projeto-final-angular/biblioteca-digital` (Linux; antes em `C:\curso-angular\biblioteca-digital`, no Windows)
 
@@ -434,6 +434,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 | 2026-12-25 | Guia criado | Nenhuma etapa iniciada |
 | 2026-12-27 | Etapa 1 | Node 22.24.0, npm 10.9.9 e Angular CLI 18.2.21 instalados. Execução de scripts liberada no PowerShell (`RemoteSigned`, usuário atual) |
 | 2026-12-28 | Etapas 2, 3 e 4 (parcial) | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
+| 2026-12-29 | Etapas 4 (4.5), 5 e 6 | Home, LivrosModule com lazy loading, rota coringa, listagem, exclusão e erros da API testados no navegador. Os links Editar e Novo livro voltam para a Home até as rotas das Etapas 7 e 8 existirem. Projeto de volta ao Windows, em `Documents\cursos\projeto-final-angular`. `.node-version` fixa o Node 22 (fnm); conferir `node -v` ao abrir o terminal |
 
 ---
 
