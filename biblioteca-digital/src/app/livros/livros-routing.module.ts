@@ -5,6 +5,7 @@ import { LivroFormComponent } from './livro-form/livro-form.component';
 
 const routes: Routes = [
   { path: 'novo', component: LivroFormComponent },
+  { path: 'editar/:id', component: LivroFormComponent },
   { path: '', component: LivroListaComponent }
 ];
 

@@ -1,4 +1,4 @@
-<h1>Novo Livro</h1>
+<h1>{{ idLivro ? 'Editar Livro' : 'Novo Livro' }}</h1>
 
 @if(erroSalvar) {
 <div class="alert alert-danger" role="alert">{{ erroSalvar }}</div>

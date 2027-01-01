@@ -11,8 +11,8 @@
       "id": "2",
       "titulo": "1984",
       "autor": "George Orwell",
-      "ano": 1949,
-      "genero": "Distopia"
+      "genero": "Distopia",
+      "ano": 1949
     }
   ]
 }

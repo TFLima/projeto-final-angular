@@ -235,7 +235,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 - [x] 4.5 NavbarComponent com links `routerLink` e `routerLinkActive`
 - [x] 4.6 Navbar exportada e exibida no AppComponent
 - [x] 4.7 Teste de `listar()` no console OK
-- [ ] 4.8 (Recomendado) componente reutilizável extra (erro de campo / alerta)
+- [x] 4.8 (Recomendado) componente reutilizável extra (erro de campo / alerta)
 
 ---
 
@@ -360,11 +360,11 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 **Ponto de verificação:** clicar em Editar abre o form preenchido; alterar e salvar atualiza a tabela e o `db.json` sem mudar o `id`; `/livros/editar/id-que-nao-existe` é tratado.
 
-- [ ] 8.1 Rota `editar/:id` configurada
-- [ ] 8.2 Leitura do id e preenchimento do form
-- [ ] 8.3 Título e ação do submit variam conforme o modo
-- [ ] 8.4 Atualização (PUT) funcionando
-- [ ] 8.5 Tratamento de id inexistente
+- [x] 8.1 Rota `editar/:id` configurada
+- [x] 8.2 Leitura do id e preenchimento do form
+- [x] 8.3 Título e ação do submit variam conforme o modo
+- [x] 8.4 Atualização (PUT) funcionando
+- [x] 8.5 Tratamento de id inexistente
 
 ---
 
@@ -419,7 +419,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 
 ## 12. Registro de progresso (atualizar ao fim de cada sessão)
 
-**Estado atual:** Etapas 1, 2, 3, 5, 6 e 7 concluídas. Etapa 4 concluída, exceto o componente extra (4.8). Próximo: extrair a mensagem de erro de campo do formulário para um componente do SharedModule (4.8) e, depois, a Etapa 8 (edição).
+**Estado atual:** Etapas 1 a 8 concluídas, incluindo o componente extra (4.8, `app-erro-campo`). CRUD completo. Próximo: Etapa 9 (acabamento, README e conferência com o PDF). O `ng build` já compila sem erros, com um aviso de tamanho do pacote inicial (600 kB, limite de 512 kB); repetir no final para marcar a 9.14.
 
 **Decisões tomadas:**
 - Ids iniciais: mantidos como "1" e "2", iguais aos do PDF, mas em texto (com aspas). Novos livros recebem UUID, então `id` será tipado como `string` (tarefa 4.2).
@@ -436,6 +436,7 @@ Para o SharedModule ser realmente "compartilhado", considere criar ao menos um d
 | 2026-12-28 | Etapas 2, 3 e 4 (parcial) | Projeto agora no Linux, com Node 22 via nvm (`nvm use 22`; o Node 26 não é compatível com o Angular 18). Bootstrap testado e funcionando |
 | 2026-12-29 | Etapas 4 (4.5), 5, 6 e 7 (parcial) | Home, LivrosModule com lazy loading, rota coringa, listagem, exclusão e erros da API testados no navegador. O link Editar volta para a Home até a rota da Etapa 8 existir. Se uma mudança não aparecer no navegador e o código compilar, reiniciar o `npm start`. Projeto de volta ao Windows, em `Documents\cursos\projeto-final-angular`. `.node-version` fixa o Node 22 (fnm); conferir `node -v` ao abrir o terminal |
 | 2026-12-31 | Etapa 7 (7.4 a 7.6) | Mensagens de validação com Bootstrap, cadastro com UUID e `ano` numérico, redirecionamento e Cancelar testados pelo aluno. Dependência `angular` (AngularJS), instalada por engano, removida. Projeto novamente no Linux |
+| 2027-01-01 | Etapas 4 (4.8) e 8 | Componente `app-erro-campo` criado no SharedModule, com `@Input()` do tipo `AbstractControl`, e usado nos quatro campos. Rota de edição, preenchimento com `patchValue`, PUT e id inexistente testados pelo aluno |
 
 ---
 
