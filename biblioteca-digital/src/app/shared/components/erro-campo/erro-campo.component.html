@@ -1,0 +1,10 @@
+@if (controle.invalid && controle.touched) {
+    <div class="invalid-feedback d-block text-danger">
+    @if (controle.hasError('required')) {
+      Campo obrigatório.
+    }
+    @if (controle.hasError('min')) {
+      O ano de publicação deve ser maior que 1900.
+    }
+  </div>
+}

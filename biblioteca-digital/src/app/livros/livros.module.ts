@@ -6,6 +6,7 @@ import { LivroListaComponent } from './livro-lista/livro-lista.component';
 
 import { ReactiveFormsModule } from '@angular/forms';
 import { LivroFormComponent } from './livro-form/livro-form.component';
+import { SharedModule } from '../shared/shared.module';
 
 @NgModule({
   declarations: [
@@ -15,7 +16,8 @@ import { LivroFormComponent } from './livro-form/livro-form.component';
   imports: [
     CommonModule,
     LivrosRoutingModule,
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    SharedModule
   ]
 })
 export class LivrosModule { }

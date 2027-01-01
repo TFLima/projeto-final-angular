@@ -1,28 +1,36 @@
+<h1>Novo Livro</h1>
+
 @if(erroSalvar) {
 <div class="alert alert-danger" role="alert">{{ erroSalvar }}</div>
 }
 
 <form [formGroup]="form" (ngSubmit)="salvarLivro()">
-    <div>
-        <label for="titulo">Título</label>
-        <input id="titulo" type="text" name="titulo" formControlName="titulo" />
+    <div class="mb-3">
+        <label for="titulo" class="form-label">Título</label>
+        <input id="titulo" type="text" class="form-control" name="titulo" formControlName="titulo" [class.is-invalid]="form.controls.titulo.invalid && form.controls.titulo.touched" />
+        <app-erro-campo [controle]="form.controls.titulo"></app-erro-campo>
     </div>
 
-    <div>
-        <label for="autor">Autor</label>
-        <input id="autor" type="text" name="autor" formControlName="autor" />
+    <div class="mb-3">
+        <label for="autor" class="form-label">Autor</label>
+        <input id="autor" type="text" class="form-control" name="autor" formControlName="autor" [class.is-invalid]="form.controls.autor.invalid && form.controls.autor.touched" />
+        <app-erro-campo [controle]="form.controls.autor"></app-erro-campo>
+
     </div>
 
-    <div>
-        <label for="genero">Gênero</label>
-        <input id="genero" type="text" name="genero" formControlName="genero" />
+    <div class="mb-3">
+        <label for="genero" class="form-label">Gênero</label>
+        <input id="genero" type="text" class="form-control" name="genero" formControlName="genero" [class.is-invalid]="form.controls.genero.invalid && form.controls.genero.touched" />
+        <app-erro-campo [controle]="form.controls.genero"></app-erro-campo>
+
     </div>
 
-    <div>
-        <label for="ano">Ano de publicação</label>
-        <input id="ano" type="number" name="ano" formControlName="ano" />
+    <div class="mb-3">
+        <label for="ano" class="form-label">Ano de publicação</label>
+        <input id="ano" type="number" class="form-control" name="ano" formControlName="ano" [class.is-invalid]="form.controls.ano.invalid && form.controls.ano.touched" />
+        <app-erro-campo [controle]="form.controls.ano"></app-erro-campo>
     </div>
 
-    <button type="submit">Salvar</button>
-    <button type="button" (click)="cancelar()">Cancelar</button>
+    <button type="submit" class="btn btn-primary me-2">Salvar</button>
+    <button type="button" class="btn btn-secondary" (click)="cancelar()">Cancelar</button>
 </form>
